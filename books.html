@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Books JSON</title>
+</head>
+<body>
+    <h2>Check Console for Output</h2>
+
+    <script>
+        // Load the JSON object
+        const books = {
+            "books": [
+                {
+                    "title": "The Great Gatsby",
+                    "author": "F. Scott Fitzgerald",
+                    "publicationYear": 1925,
+                    "genres": ["Fiction", "Classics"]
+                },
+                {
+                    "title": "To Kill a Mockingbird",
+                    "author": "Harper Lee",
+                    "publicationYear": 1960,
+                    "genres": ["Fiction", "Coming-of-Age"]
+                }
+            ]
+        };
+
+        // (a) Title of first book
+        console.log("Title of the first book:");
+        console.log(books.books[0].title);
+
+        // (b) Author of second book
+        console.log("Author of the second book:");
+        console.log(books.books[1].author);
+
+        // (c) Genres of all books
+        console.log("Genres of all books:");
+        books.books.forEach(book => {
+            console.log(book.genres);
+        });
+    </script>
+</body>
+</html>
